@@ -32,15 +32,9 @@
 
 body
 {
-    font-family: "OpenSans", sans-serif;
+    font-family: "OpenSans";
     font-size: 14px;
-    margin: 0; /* прибирає стандартні відступи браузера */
-    min-height: 100vh;
     background-color: var(--Navy850);
-    background-image: url("images/bg-curvy-desktop.svg");
-    background-repeat: no-repeat;
-    background-size: 200% 80%; /* розтягує точно по ширині, висота — пропорційно */
-    background-position: bottom center;
 }
 
 header
